@@ -1,0 +1,17 @@
+[Unit]
+Description=Website OSIS SMP Negeri 1 Sampang (Next.js)
+After=network.target
+
+[Service]
+Type=simple
+User=serverku
+WorkingDirectory=/home/serverku/Documents/Projek-web/web_osis
+Environment=NODE_ENV=production
+EnvironmentFile=/home/serverku/Documents/Projek-web/web_osis/.env.local
+ExecStart=/usr/bin/npm run start
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+

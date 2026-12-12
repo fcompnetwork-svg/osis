@@ -1,0 +1,7 @@
+[Unit]
+Description=Restart otomatis Web OSIS setelah build baru
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/systemctl restart web-osis.service
+

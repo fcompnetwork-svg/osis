@@ -1,0 +1,9 @@
+[Unit]
+Description=Pantau perubahan build Web OSIS untuk restart otomatis
+
+[Path]
+PathChanged=/home/serverku/Documents/Projek-web/web_osis/.next/BUILD_ID
+
+[Install]
+WantedBy=multi-user.target
+
